@@ -1,7 +1,7 @@
----
-title: Custom G-Code
+--- 
+title: Custom G-Code 
 description: 
-published: true
+published: true 
 date: 2023-03-15T09:19:32.581Z
 tags: 
 editor: markdown
