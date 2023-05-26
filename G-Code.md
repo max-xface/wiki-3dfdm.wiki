@@ -1,13 +1,3 @@
---- 
-title: Custom G-Code 
-description: 
-published: true 
-date: 2023-03-15T09:19:32.581Z
-tags: 
-editor: markdown
-dateCreated: 2023-03-10T10:26:32.507Z
----
-
 ## Z-offset в зависимости от типа используемой пластины
 
 Для изменения z-offset в зависимости от типа используемой пластины, нужно вставить в стартовый g-code следующий раздел:
